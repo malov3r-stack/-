@@ -1,0 +1,6 @@
+14:01:47 GET / 200 req-100
+14:02:02 GET /api/slots 200 req-101
+14:02:04 GET /images/logo.svg 404 req-102
+14:02:13 POST /api/bookings 500 req-103
+14:02:21 GET / 200 req-104
+14:03:06 GET /health 200 req-105

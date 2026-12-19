@@ -1,0 +1,6 @@
+14:02:02 INFO req-101 slots available=3
+14:02:04 WARN req-102 static file not found
+14:02:10 INFO req-103 booking request received
+14:02:13 ERROR req-103 database connection pool timeout after 3000ms
+14:02:21 INFO req-104 homepage rendered
+14:03:06 INFO req-105 process alive
